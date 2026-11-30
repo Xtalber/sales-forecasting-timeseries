@@ -1,0 +1,28 @@
+{
+  "eda": {
+    "n_observations": 36,
+    "start_date": "2001-01-01",
+    "end_date": "2003-12-01",
+    "mean_value": 312.6
+  },
+  "evaluation": {
+    "best_model": "Ridge",
+    "models": {
+      "Ridge": {
+        "rmse": 84.4049,
+        "mae": 68.5616,
+        "r2": 0.2524
+      },
+      "RandomForest": {
+        "rmse": 198.6086,
+        "mae": 171.0229,
+        "r2": -3.1395
+      },
+      "HistGradientBoosting": {
+        "rmse": 287.7373,
+        "mae": 270.6726,
+        "r2": -7.6884
+      }
+    }
+  }
+}
